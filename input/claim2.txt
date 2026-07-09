@@ -1,0 +1,38 @@
+Policy Number: POL567890
+
+Policyholder Name: Sneha Rao
+
+Effective Dates: 01-03-2026 to 28-02-2027
+
+Incident Date: 07-07-2026
+
+Incident Time: 02:00 PM
+
+Location: Mysore
+
+Description:
+Vehicle hit a roadside pole.
+
+Claimant:
+Sneha Rao
+
+Third Parties:
+
+Contact Details:
+sneha@email.com
+9876501234
+
+Asset Type:
+Car
+
+Asset ID:
+KA09CD9876
+
+Estimated Damage:
+
+Claim Type:
+Vehicle
+
+Attachments:
+
+Initial Estimate:

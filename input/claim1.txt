@@ -1,0 +1,42 @@
+Policy Number: POL123456
+
+Policyholder Name: Rahul Sharma
+
+Effective Dates: 01-01-2026 to 31-12-2026
+
+Incident Date: 05-07-2026
+
+Incident Time: 10:30 AM
+
+Location: Bangalore
+
+Description:
+A car collided with another vehicle at a traffic signal. Minor damage to the front bumper.
+
+Claimant:
+Rahul Sharma
+
+Third Parties:
+Amit Kumar
+
+Contact Details:
+rahul@email.com
+9876543210
+
+Asset Type:
+Car
+
+Asset ID:
+KA01AB1234
+
+Estimated Damage:
+18000
+
+Claim Type:
+Vehicle
+
+Attachments:
+Photos, FIR
+
+Initial Estimate:
+18000

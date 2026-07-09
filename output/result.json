@@ -1,0 +1,26 @@
+{
+    "extractedFields": {
+        "Policy Number": "POL999111",
+        "Policyholder Name": "Arjun Mehta",
+        "Effective Dates": "01-04-2026 to 31-03-2027",
+        "Date": "08-07-2026",
+        "Time": "08:00 PM",
+        "Location": "Mangalore",
+        "Description": "The accident appears staged and contains inconsistent statements. Possible fraud suspected.",
+        "Claimant": "Arjun Mehta",
+        "Third Parties": "Unknown",
+        "Contact Details": {
+            "Email": "arjun@email.com",
+            "Phone": "9999999999"
+        },
+        "Asset Type": "Bike",
+        "Asset ID": "KA19XY5678",
+        "Estimated Damage": 45000,
+        "Claim Type": "Vehicle",
+        "Attachments": "Photos",
+        "Initial Estimate": 45000
+    },
+    "missingFields": [],
+    "recommendedRoute": "Investigation Flag",
+    "reasoning": "Description contains suspicious keywords."
+}
